@@ -9,6 +9,8 @@ Bluetooth Module: HC-05 for wireless connectivity
 Control App: Sritu Hobby app (Android/iOS) for remote operation
 Chassis: Transparent acrylic base with four wheels for easy prototyping
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete project guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/remote-control-car/).
+
 Features:
 
 Forward, backward, left, right, and stop controls via Bluetooth
@@ -21,3 +23,7 @@ How It Works:
 Hardware Setup: Connect the L298 motor driver to Arduino pins for PWM speed control. Wire HC-05 to serial pins (TX/RX) for Bluetooth pairing.
 Software: The Arduino sketch (rc_car.ino) handles Bluetooth commands from the Sritu Hobby app, parsing inputs to drive motors.
 App Integration: Use the app's joystick interface to send serial commands like 'F' for forward.
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
