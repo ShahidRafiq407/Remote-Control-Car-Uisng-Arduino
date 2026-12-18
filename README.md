@@ -9,7 +9,7 @@ Bluetooth Module: HC-05 for wireless connectivity
 Control App: Sritu Hobby app (Android/iOS) for remote operation
 Chassis: Transparent acrylic base with four wheels for easy prototyping
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete project guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/remote-control-car/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete project guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/bluetooth-rc-car/).
 
 Features:
 
